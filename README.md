@@ -10,6 +10,14 @@ Aquí presento su funcionamiento, arquitectura, aprendizajes y pruebas mediante 
 
 > **Proyecto académico independiente.** No es un servicio oficial de la universidad ni consulta sus sistemas reales. Las personas, identificadores y contactos que aparecen en las capturas son ficticios.
 
+## Utilidad del caso y aporte que puedo respaldar
+
+El prototipo explora cómo acercar horarios y materias a quien hace una pregunta, consultando registros en lugar de exigirle recorrer tablas. Puedo apoyar la definición de respuestas esperadas y su comprobación. Para uso real habría que validar exactitud, permisos y datos con la institución; no es un servicio universitario oficial.
+
+**Tareas y base técnica:** Practiqué fundamentos de Python y TensorFlow/Keras en clase. En el proyecto relacioné intención, entidades y registros SQL Server para entender qué dato necesita una respuesta. Esta base permite apoyar requisitos y comprobaciones de consultas, distinguiendo reglas explícitas de resultados del clasificador; el código tuvo asistencia importante de IA.
+
+**Cómo contrastarlo:** Demostración Flask con SQL Server, 18 intenciones y 480 frases de entrenamiento. El caso documenta seis capturas y 30 pruebas funcionales locales. Consulta también la participación y las limitaciones documentadas en este repositorio.
+
 ## Qué aprendí con este proyecto
 
 El aprendizaje principal fue **entender cómo conectar una pregunta escrita con una respuesta basada en datos**. Para conseguirlo trabajé con un recorrido que combina Python, clasificación de intenciones y SQL Server.
